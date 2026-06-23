@@ -1,0 +1,40 @@
+# ── Secrets ────────────────────────────────────────────────────────────────
+# NEVER commit real credentials. Keep .env local; share .env.example instead.
+.env
+.env.*
+!.env.example
+
+# ── Python ─────────────────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ── Data (sent to DevOps separately, not via GitHub) ─────────────────────────
+data/
+*.pdf
+
+# ── ML model weights (too big for GitHub — sent separately) ──────────────────
+app/models/ml/*.h5
+app/models/ml/*.h5.bak
+*.h5
+*.bak
+
+# ── Vector DB backups / snapshots ────────────────────────────────────────────
+*.snapshot
+*.tar.gz
+qdrant_storage/
+redis_data/
+
+# ── OS / editor junk ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
